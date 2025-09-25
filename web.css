@@ -1,0 +1,75 @@
+body{
+  background-color: hsla(20, 95%, 30%, 0.833);
+
+  margin: 0;
+  padding: 0;
+}
+.container{
+  max-width: 400px;
+  margin: 50px auto;
+  font-family: Arial, Helvetica, sans-serif;
+  background-image: url(https://i.pinimg.com/736x/4e/43/47/4e4347489e411396189a611b05645ae2.jpg);
+  background-size: cover;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.9);
+  height: 400px;
+  padding: 50px 20px;
+  border-radius: 10px;
+  width: 400px;
+}
+.input{
+  display: flex;
+  gap: 10px;
+  justify-content: space-between;
+}
+h1{
+  text-align: center;
+  color: #000000;
+  margin-bottom: 20px;
+  margin-top: 50px;
+}
+#radius {
+  flex: 1;
+  margin-left: 0;
+  padding: 10px;
+  width: 50%;
+  font-size: 16px;
+  border: 2px solid #ccc;
+  border-radius: 8px;
+  outline: none;
+  transition: all 0.3s ease;
+}
+#btn{
+  padding: 10px 20px;
+  border-radius: 8px;
+  border: 2px solid #ccc;
+}
+#btn:hover{
+  background-color: #b3b2b2;
+  cursor: pointer;
+}
+#result{
+  display: none;
+  background-color: #ffffff;
+  padding: 15px;
+  border-radius: 8px;
+  width: 50%;
+  margin-top: 40px;
+  text-align: center;
+  font-size: 18px;
+  color: #000000;
+}
+#meme{
+  display: none;
+  text-align: center;
+  margin-top: 20px;
+  color: #ffffff;
+  border-radius: 10px;
+}
+#meme2{
+  display: none;
+  text-align: center;
+  height: 230px;
+  margin-top: 20px;
+  color: #ffffff;
+  border-radius: 20px;
+}
